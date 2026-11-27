@@ -1,0 +1,10 @@
+# Rien qui provienne du jeu ne doit etre versionne
+build/
+extract/
+*.bin
+*.cue
+*.iso
+*.exe
+*.EXE
+SCES_*
+__pycache__/
